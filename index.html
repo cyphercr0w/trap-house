@@ -1,1 +1,186 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Trap House: Street Empire</title><link rel="stylesheet" href="legal/estilo.css"></head><body><main class="in"><h1>Trap House: Street Empire</h1><p>In development for Android and iOS.</p><div class="lista"><a href="legal/en/index.html">Privacy, terms and support</a><a href="legal/es/index.html" lang="es">Privacidad, términos y soporte</a></div></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trap House: Street Empire, online heist game for mobile</title><meta name="description" content="Rob the city, escape the police and build a house worth raiding. An online heist game for Android, now signing up testers.">
+<link rel="canonical" href="https://cyphercr0w.github.io/trap-house/"><link rel="alternate" hreflang="en" href="https://cyphercr0w.github.io/trap-house/"><link rel="alternate" hreflang="es" href="https://cyphercr0w.github.io/trap-house/es/"><link rel="alternate" hreflang="x-default" href="https://cyphercr0w.github.io/trap-house/">
+<meta property="og:title" content="Trap House: Street Empire"><meta property="og:description" content="Rob the city, escape the police and build a house worth raiding. An online heist game for Android, now signing up testers."><meta property="og:image" content="https://cyphercr0w.github.io/trap-house/media/og.png"><meta property="og:url" content="https://cyphercr0w.github.io/trap-house/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16181b"><link rel="icon" href="media/icono.png">
+<link rel="preload" href="media/asap.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Asap;src:url(media/asap.woff2) format("woff2");font-weight:100 900;font-stretch:75% 125%;font-display:swap}
+:root{--noche:#16181b;--sol:#ffcb2e;--luz:#f6f5f1;--tinta:#0c0d0f;--panel:#24272c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--noche)}
+body{margin:0;color:var(--luz);font:400 1.125rem/1.55 Asap,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,.boton,[role=tab],figcaption strong{font-stretch:75%;font-weight:900}
+h1,h2{line-height:1.02;letter-spacing:-.005em;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.4rem,6.2vw,4.6rem)}
+p{margin:0;max-width:36rem;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--luz);outline-offset:3px}
+.ancho{width:min(76rem,100% - 2.5rem);margin-inline:auto}
+
+.tapa{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;isolation:isolate}
+.tapa video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.tapa::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,var(--noche) 2%,rgb(22 24 27/.84) 26%,rgb(22 24 27/.32) 58%,rgb(22 24 27/0) 78%)}
+.idioma{position:absolute;top:1rem;right:max(1.25rem,calc(50% - 38rem));padding:.55rem .9rem;background:rgb(12 13 15/.72);border-radius:6px;text-decoration:none;font-weight:600}
+.pausa{position:absolute;top:1rem;left:max(1.25rem,calc(50% - 38rem));width:44px;height:44px;border:0;border-radius:6px;background:rgb(12 13 15/.72);color:var(--luz);cursor:pointer;display:grid;place-items:center}
+.pausa svg{width:18px;height:18px;fill:currentColor}
+.tapa .ancho{padding-block:8rem 2.75rem;display:grid;gap:1.1rem}
+.marca{width:min(33rem,82vw);height:auto;display:block}
+.tapa h1{font-size:clamp(1.6rem,3.5vw,2.6rem);max-width:21em;line-height:1.08}
+.botones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.4rem}
+.boton{display:inline-flex;align-items:center;gap:.8rem;min-height:64px;padding:.6rem 1.4rem .6rem 1.1rem;border:0;border-radius:8px;background:var(--sol);color:var(--tinta);font-family:inherit;font-size:1.5rem;line-height:1.05;text-align:left;text-decoration:none;cursor:pointer}
+.boton small{display:block;font:500 .95rem/1.25 Asap,sans-serif;font-stretch:100%}
+.boton svg{width:30px;height:30px;fill:currentColor;flex:none}
+.boton:hover{background:#ffd75e}.boton:active{translate:0 2px}
+.boton.luego{background:rgb(12 13 15/.78);color:var(--luz);box-shadow:inset 0 0 0 2px rgb(255 244 228/.45)}
+.boton.luego:hover{background:var(--tinta)}
+.boton[disabled]{opacity:.65;cursor:progress}
+.aviso{font-size:1.02rem;max-width:42rem}
+#iosmsg{background:var(--tinta);padding:.8rem 1rem;border-radius:8px;max-width:42rem}
+
+.noche{padding-block:clamp(4rem,9vw,7.5rem);display:grid;gap:1.6rem}
+[role=tablist]{display:flex;flex-wrap:wrap;gap:.2rem 2rem}
+[role=tab]{background:none;border:0;padding:.4rem 0;font-family:inherit;font-size:clamp(1.5rem,2.7vw,2.1rem);line-height:1.1;color:#a9adb3;cursor:pointer;box-shadow:inset 0 -4px 0 transparent}
+[role=tab]:hover{color:var(--luz)}
+[role=tab][aria-selected=true]{color:var(--sol);box-shadow:inset 0 -4px 0 var(--sol)}
+.escena figure{margin:0;display:none}
+.escena figure.on{display:grid;gap:1rem}
+.escena img{width:100%;height:auto;display:block;border-radius:14px;border:clamp(6px,1vw,12px) solid var(--panel)}
+figcaption{max-width:44rem;font-size:1.2rem;order:-1;min-height:3.1em}
+figcaption strong{display:none}
+
+.asalto{background:var(--sol);color:var(--tinta)}
+.asalto .ancho{padding-block:clamp(3.5rem,8vw,6.5rem);display:grid;gap:clamp(1.8rem,4vw,3.5rem);grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center}
+.asalto h2{font-size:clamp(2.3rem,4.6vw,3.7rem);margin-bottom:1rem}
+.trailer{position:relative;border-radius:14px;overflow:hidden;background:var(--tinta);aspect-ratio:16/9}
+.trailer video{width:100%;height:100%;display:block}
+.trailer button{position:absolute;inset:0;width:100%;border:0;cursor:pointer;background:url(media/reel.jpg) center/cover;display:grid;place-items:center}
+.trailer button span{width:92px;height:92px;border-radius:50%;background:var(--sol);display:grid;place-items:center}
+.trailer button:hover span{background:#ffd75e}
+.trailer svg{width:36px;height:36px;fill:var(--tinta);margin-left:6px}
+
+.entrar{padding-block:clamp(4rem,9vw,7rem);display:grid;gap:1.3rem;justify-items:start}
+footer{background:var(--tinta);font-size:1rem}
+footer .ancho{padding-block:1.6rem 2rem;display:grid;gap:.6rem}
+footer nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+footer nav a{padding:.6rem 0}
+
+dialog{width:min(33rem,100% - 1.5rem);max-height:calc(100dvh - 1.5rem);overflow:auto;border:0;border-radius:14px;padding:clamp(1.25rem,4vw,2rem);background:#fff;color:var(--tinta)}
+dialog::backdrop{background:rgb(12 13 15/.78)}
+dialog h2{font-size:2.1rem;padding-right:3rem}
+dialog h2:focus{outline:none}
+dialog p{margin-top:.6rem}
+dialog a{font-weight:600}
+dialog :focus-visible,.asalto :focus-visible{outline-color:var(--tinta)}
+.cerrar{position:absolute;top:.9rem;right:.9rem;width:44px;height:44px;border:0;background:none;color:inherit;cursor:pointer;display:grid;place-items:center}
+.cerrar svg{width:20px;height:20px;stroke:currentColor;stroke-width:3;fill:none}
+label{display:block;font-weight:600;margin-top:1.3rem}
+input[type=email]{display:block;width:100%;margin-top:.4rem;padding:.8rem .9rem;font:500 1.15rem Asap,sans-serif;color:inherit;background:#fff;border:2px solid #8a8d92;border-radius:8px}
+input[aria-invalid=true]{border-color:#b3231c}
+.casilla{display:grid;grid-template-columns:26px 1fr;gap:.75rem;font-weight:400;align-items:start}
+.casilla input{width:26px;height:26px;margin:0;accent-color:var(--tinta)}
+.error{color:#a01c16;font-weight:600;min-height:1.6em}
+dialog .boton{width:100%;justify-content:center;margin-top:.4rem}
+.trampa{position:absolute;left:-9999px}
+ol{list-style:none;padding:0;margin:1.2rem 0 0;counter-reset:p}
+ol li{counter-increment:p;display:grid;grid-template-columns:2.4rem 1fr;gap:0 .8rem;padding:.9rem 0;border-top:2px solid #dcdde0}
+ol li::before{content:counter(p);grid-row:1/4;font:900 2.2rem/1 Asap;font-stretch:75%;color:var(--tinta)}
+ol p{margin:.1rem 0 .4rem;font-size:1.03rem}
+ol a{justify-self:start;padding:.55rem 1rem;background:var(--tinta);color:#fff;border-radius:8px;text-decoration:none}
+[hidden]{display:none!important}
+@media (max-width:760px){
+ .asalto .ancho{grid-template-columns:1fr}
+ [role=tablist]{display:none}
+ .escena{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-1.25rem;padding:0 1.25rem .8rem}
+ .escena figure,.escena figure.on{display:grid;gap:.8rem;align-content:start;flex:0 0 88%;scroll-snap-align:center}
+ .escena img{border-width:5px;border-radius:10px}
+ figcaption{font-size:1.08rem;order:0;min-height:0}
+ figcaption strong{display:block;font-size:1.7rem;line-height:1.1;color:var(--sol);margin-bottom:.2rem}
+ .botones .boton{flex:1 1 100%}
+ .trailer button span{width:72px;height:72px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="tapa">
+ <video id="fondo" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+ <button class="pausa" id="pausa" type="button" aria-label="Pause / Pausa"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button>
+ <a class="idioma" href="es/" hreflang="es" lang="es">Español</a>
+ <div class="ancho">
+  <img class="marca" src="media/marca.webp" width="1200" height="330" alt="Trap House: Street Empire">
+  <h1>Rob the city. Escape the police. Build a house worth raiding.</h1>
+  <p>An online heist game for your phone, set in a coastal city you share with other players.</p>
+  <div class="botones">
+   <button class="boton" type="button" data-entrar><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm0 3v14h10V4zm5 15.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg><span>Android<small>Closed test on Google Play</small></span></button>
+   <button class="boton luego" type="button" id="ios" aria-expanded="false" aria-controls="iosmsg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 1h8a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3zm0 2a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1h-1.5a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1z"/></svg><span>iPhone<small>App Store, after Android</small></span></button>
+  </div>
+  <p id="iosmsg" role="status" hidden>There is no iPhone version yet. We are finishing Android first and will bring it to the App Store afterwards.</p>
+  <p class="aviso">The game is in development. Right now it is a closed test for adults: you will find bugs, and things will change.</p>
+ </div>
+</header>
+<main>
+ <section class="noche ancho" aria-labelledby="hn">
+  <h2 id="hn">How a night goes</h2>
+  <div role="tablist" aria-labelledby="hn"><button type="button" role="tab" id="t0" aria-controls="p0" aria-selected="true">Rob it</button><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex=-1>Lose them</button><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex=-1>Sell it</button><button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex=-1>Build it</button><button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex=-1>Wear it</button></div>
+  <div class="escena"><figure role="tabpanel" id="p0" aria-labelledby="t0" class=on><img src="media/joyeria_en.webp" width="1600" height="900" alt="Rob it" loading="lazy"><figcaption><strong>Rob it</strong>Kiosks, markets, jewelry stores, houses and a bank. Pick the lock quietly or walk in loud. Your bag only holds so much, so choose what leaves with you.</figcaption></figure><figure role="tabpanel" id="p1" aria-labelledby="t1"><img src="media/persecucion_en.webp" width="1600" height="900" alt="Lose them" loading="lazy"><figcaption><strong>Lose them</strong>Up to five stars. The more noise you make, the harder the police push. Break away on foot or in a car with the trunk loaded.</figcaption></figure><figure role="tabpanel" id="p2" aria-labelledby="t2"><img src="media/mercado_en.webp" width="1600" height="900" alt="Sell it" loading="lazy"><figcaption><strong>Sell it</strong>The black market moves around the city. Make it there and the money is yours. Go down on the way and anyone can take your bag.</figcaption></figure><figure role="tabpanel" id="p3" aria-labelledby="t3"><img src="media/casa_en.webp" width="1600" height="900" alt="Build it" loading="lazy"><figcaption><strong>Build it</strong>Buy a lot and work your way from one room to a mansion. Add a storeroom, a workshop, a garage, fences, locks and a siren.</figcaption></figure><figure role="tabpanel" id="p4" aria-labelledby="t4"><img src="media/mascaras_en.webp" width="1600" height="900" alt="Wear it" loading="lazy"><figcaption><strong>Wear it</strong>Twelve characters, plus masks, clothes and bags. They change how you look, never how strong you are.</figcaption></figure></div>
+ </section>
+ <section class="asalto" aria-labelledby="ha"><div class="ancho">
+  <div><h2 id="ha">Your house can be raided too</h2><p>Other players can break in, even while you are away. You can do the same to them: one robber, six minutes, get in and get out.</p></div>
+  <div class="trailer" id="trailer"><video playsinline preload="none" src="media/reel_en.mp4" aria-label="Watch the trailer"></video><button type="button" aria-label="Play the trailer with sound"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 1v22l18-11z"/></svg></span></button></div>
+ </div></section>
+ <section class="entrar ancho" aria-labelledby="hj"><h2 id="hj">Be one of the first inside</h2><p>We need Android players to test it with us. Leave the Gmail address you use on Google Play and we will get you access.</p><button class="boton" type="button" data-entrar><span>Join the Android test</span></button></section>
+</main>
+<footer><div class="ancho"><nav aria-label="Languages and pages"><a href="legal/en/privacy.html">Privacy</a><a href="legal/en/terms.html">Terms</a><a href="legal/en/delete-account.html">Delete your account</a><a href="legal/en/support.html">Support</a><a href="es/" hreflang="es" lang="es">Español</a></nav><p>Rated for adults: realistic violence, simulated gambling and references to a made-up drug.</p></div></footer>
+
+<dialog id="d" aria-labelledby="dt">
+ <button class="cerrar" type="button" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2l16 16M18 2L2 18"/></svg></button>
+ <form id="f" novalidate>
+  <h2 id="dt" tabindex="-1">Join the Android test</h2><p>It is a closed test on Google Play, free, for people aged 18 or over.</p>
+  <label for="m">Gmail address you use on Google Play</label><input id="m" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="name@gmail.com" aria-describedby="e" required>
+  <div class="trampa" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+  <label class="casilla"><input id="a" type="checkbox"><span>I am 18 or older and I accept the <a href="legal/en/privacy.html">privacy policy</a> and the <a href="legal/en/terms.html">terms</a>.</span></label>
+  <p class="error" id="e" role="alert"></p>
+  <button class="boton" type="submit">Sign me up</button>
+ </form>
+ <div id="espera" hidden><h2 tabindex="-1">You are on the list</h2><p>Google is still reviewing the game. As soon as it is approved we will email the download link to <b></b>. Check your spam folder too.</p></div>
+ <div id="pasos" hidden><h2 tabindex="-1">You are on the list</h2><p>We also sent these steps to <b></b>. Use that same account on your phone.</p><ol>
+  <li><strong>Join the test group</strong><p>One tap on “Join group”. That is what gives your account access.</p><a data-k="group" target="_blank" rel="noopener">Open the group</a></li>
+  <li><strong>Accept the test</strong><p>Google shows a page with a “Become a tester” button.</p><a data-k="optin" target="_blank" rel="noopener">Open the test page</a></li>
+  <li><strong>Install the game</strong><p>Google Play can take a few minutes to show it. Keep it installed for 14 days: that helps us reach the public release.</p><a data-k="store" target="_blank" rel="noopener">Open Google Play</a></li></ol></div>
+</dialog>
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],X={"email": "Type the full address, for example name@gmail.com.", "ageerr": "You need to be 18 or older and tick the box to join.", "fail": "Your sign-up did not go through. Check your connection and try again.", "busy": "Too many sign-ups right now. Try again in a few minutes.", "send": "Sign me up", "sending": "Signing you up…"},API="https://script.google.com/macros/s/AKfycbx5cTg60mkKjRy8_DZnfgm4e4l_Axx1sNg7NqimCuYvvvaafgWBVLoOd8JID7I5T6Sm/exec",R="";
+// portada: vertical en celular, horizontal en pantalla ancha; quieta si se pide menos movimiento
+const v=$('#fondo'),alto=matchMedia('(max-aspect-ratio:1/1)'),calma=matchMedia('(prefers-reduced-motion:reduce)').matches,pb=$('#pausa');
+const icono=()=>{$('path',pb).setAttribute('d',v.paused?'M4 1v16l13-8z':'M3 2h4v14H3zM11 2h4v14h-4z')};
+const poner=()=>{const n=alto.matches?'v':'h';v.poster=`${R}media/loop_${n}.jpg`;v.src=`${R}media/loop_${n}.mp4`;if(!calma)v.play().catch(()=>{})};
+v.onplay=v.onpause=icono;pb.onclick=()=>v.paused?v.play():v.pause();poner();icono();alto.addEventListener('change',poner);
+let quiso=!calma;new IntersectionObserver(([e])=>{if(!e.isIntersecting){quiso=!v.paused;v.pause()}else if(quiso)v.play().catch(()=>{})}).observe(v);
+// una noche
+const T=$$('[role=tab]'),P=$$('[role=tabpanel]');
+const ver=i=>{T.forEach((t,k)=>{t.setAttribute('aria-selected',k==i);t.tabIndex=k==i?0:-1});P.forEach((p,k)=>p.classList.toggle('on',k==i));$$('img',P[i]).forEach(m=>m.loading='eager')};
+T.forEach((t,i)=>{t.onclick=()=>ver(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+T.length)%T.length;ver(n);T[n].focus()}}});
+// tráiler
+$('#trailer button').onclick=e=>{const w=$('#trailer video');e.currentTarget.remove();w.controls=true;w.play();w.focus();quiso=false;v.pause()};
+$('#ios').onclick=e=>{const m=$('#iosmsg');m.hidden=!m.hidden;e.currentTarget.setAttribute('aria-expanded',!m.hidden)};
+// registro
+const d=$('#d'),f=$('#f'),err=$('#e'),b=$('.boton',f),mal=(t,el)=>{err.textContent=t;$('#m').setAttribute('aria-invalid',el===$('#m'));if(el)el.focus()};
+$$('[data-entrar]').forEach(x=>x.onclick=()=>{d.showModal();if(!f.hidden)$('#m').focus()});
+$('.cerrar').onclick=()=>d.close();d.onclick=e=>{if(e.target===d&&e.offsetY<0||e.target===d&&(e.clientX<d.getBoundingClientRect().left||e.clientX>d.getBoundingClientRect().right||e.clientY<d.getBoundingClientRect().top||e.clientY>d.getBoundingClientRect().bottom))d.close()};
+f.onsubmit=async e=>{e.preventDefault();const m=$('#m').value.trim().toLowerCase();
+ if(!/^[a-z0-9][a-z0-9._%+-]*@[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(m))return mal(X.email,$('#m'));
+ if(!$('#a').checked)return mal(X.ageerr,$('#a'));
+ mal('');b.disabled=true;b.textContent=X.sending;
+ try{const r=await(await fetch(API,{method:'POST',body:JSON.stringify({email:m,adult:true,lang:'en',website:f.website.value})})).json();
+  if(!r.ok){mal(r.error==='email'?X.email:r.error==='busy'?X.busy:X.fail,r.error==='email'?$('#m'):null);return}
+  const s=$(r.open?'#pasos':'#espera');$('p b',s).textContent=m;if(r.open)$$('a[data-k]',s).forEach(a=>{const u=r.links[a.dataset.k];if(u&&u.startsWith('https://'))a.href=u;else a.closest('li').hidden=true});
+  f.hidden=true;s.hidden=false;d.setAttribute('aria-labelledby','');$('h2',s).focus()
+ }catch(_){mal(X.fail)}finally{b.disabled=false;b.textContent=X.send}};
+})();
+</script>
+</body></html>
