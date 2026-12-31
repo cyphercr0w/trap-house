@@ -1,0 +1,69 @@
+# Trap House: Street Empire
+
+> Trap House: Street Empire is an online multiplayer heist game for Android, published by REX Corp. Players rob a shared coastal city, sell the loot and build houses that others can raid. It is in closed testing on Google Play, for adults only.
+
+Facts as of 2026-12-31. The game is in development and details can change.
+
+- Platform: Android 7.0 or later
+- Players: Online, solo or in crews of up to three
+- Price: Free closed test, no ads
+- Size: 1.2 GB, with 2 GB free
+- Languages: English and Spanish
+- Fresh start: Every 15 days
+- Age: 18 or older
+- Publisher: REX Corp. Contact: bitdeck.10@gmail.com
+- iPhone: no version yet. Android comes first.
+- Release date: not announced. The closed test comes first.
+
+## Questions and answers
+
+### What is Trap House: Street Empire?
+It is an online multiplayer heist game for Android, played in third person. You rob stores, houses and a bank, escape the police, sell the loot and build a house that other players can raid.
+
+### Is it free?
+Yes, the closed test is free and has no ads. Masks and clothes change how you look, never how strong you are.
+
+### Which phones does it run on?
+Android phones with version 7.0 or later. We are still testing more models, so tell us if it runs badly on yours.
+
+### How much space does it take?
+It takes up 1.2 GB. Keep about 2 GB free so the download and the updates fit.
+
+### How do I join the test?
+Sign up at playtraphouse.com with the Gmail address you use on Google Play. You then get three steps: join the test group, accept the test and install the game.
+
+### Is there an iPhone version?
+Not yet. Android comes first and the App Store comes later, with no date so far.
+
+### Is it an online game?
+Yes. You share the city with other players, so you need a connection. There is also an offline mode, with separate progress that never mixes with your online game.
+
+### Do I need an account?
+Not to play: you can enter as a guest, with no email or password. To join the closed test you do need the Google account you use on Google Play.
+
+### How old do I have to be?
+You have to be 18 or older. It is fiction with violence, robbery, a made-up plant that is produced and sold, and simulated gambling with in-game money only. No real money can be bet or won.
+
+### How often is there a wipe?
+Every 15 days. Everyone goes back to zero at the same time, and the game always shows how long is left.
+
+### What do I keep after a wipe?
+You keep your skins, your diamonds and your prestige. Houses, money, weapons and items are reset. While the test lasts, we may also need to reset everything.
+
+### When does it come out?
+There is no public release date yet. The closed test comes first.
+
+## Pages
+
+- [Home](https://playtraphouse.com/): the game, the trailer and the sign-up form for the closed test
+- [Closed test](https://playtraphouse.com/closed-test/): Join the Trap House: Street Empire closed test on Google Play step by step, and what to do if the game shows as not available.
+- [How to play](https://playtraphouse.com/how-to-play/): Your first robbery in Trap House: Street Empire: what to rob, how to avoid the police, where to sell the loot and how to protect your house.
+- [Support](https://playtraphouse.com/legal/en/support.html): how to report a problem or recover an account
+- [Privacy policy](https://playtraphouse.com/legal/en/privacy.html)
+- [Terms of use](https://playtraphouse.com/legal/en/terms.html)
+
+## Español
+
+- [Portada](https://playtraphouse.com/es/): el juego, el tráiler y el registro para la prueba cerrada
+- [Prueba cerrada](https://playtraphouse.com/es/prueba-cerrada/): Entra paso a paso a la prueba cerrada de Trap House: Street Empire en Google Play, y qué hacer si el juego aparece como no disponible.
+- [Cómo jugar](https://playtraphouse.com/es/como-jugar/): Tu primer robo en Trap House: Street Empire: qué robar, cómo evitar a la policía, dónde vender el botín y cómo cuidar tu casa.
