@@ -88,6 +88,9 @@ dialog .boton{width:100%;justify-content:center;margin-top:.4rem}
 ol{list-style:none;padding:0;margin:1.2rem 0 0;counter-reset:p}
 ol li{counter-increment:p;display:grid;grid-template-columns:2.4rem 1fr;gap:0 .8rem;padding:.9rem 0;border-top:2px solid #dcdde0}
 ol li::before{content:counter(p);grid-row:1/4;font:900 2.2rem/1 Asap;font-stretch:75%;color:var(--tinta)}
+ol li.listo::before{content:'\2713'}
+.visto{font-size:.85rem;font-weight:600;color:#55595f}
+.otro{margin-top:.6rem;padding:.6rem 0;min-height:44px;border:0;background:none;color:inherit;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
 ol p{margin:.1rem 0 .4rem;font-size:1.03rem}
 ol a{justify-self:start;padding:.55rem 1rem;background:var(--tinta);color:#fff;border-radius:8px;text-decoration:none}
 [hidden]{display:none!important}
@@ -115,7 +118,7 @@ ol a{justify-self:start;padding:.55rem 1rem;background:var(--tinta);color:#fff;b
   <h1>Rob the city. Escape the police. Build a house worth raiding.</h1>
   <p>An online heist game for your phone, set in a coastal city you share with other players.</p>
   <div class="botones">
-   <button class="boton" type="button" data-entrar><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm0 3v14h10V4zm5 15.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg><span>Android<small>Closed test on Google Play</small></span></button>
+   <button class="boton" type="button" data-entrar><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm0 3v14h10V4zm5 15.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg><span>Android<small data-ya="You are in: see your steps">Closed test on Google Play</small></span></button>
    <button class="boton luego" type="button" id="ios" aria-expanded="false" aria-controls="iosmsg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 1h8a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3zm0 2a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1h-1.5a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1z"/></svg><span>iPhone<small>App Store, after Android</small></span></button>
   </div>
   <p id="iosmsg" role="status" hidden>There is no iPhone version yet. We are finishing Android first and will bring it to the App Store afterwards.</p>
@@ -132,7 +135,7 @@ ol a{justify-self:start;padding:.55rem 1rem;background:var(--tinta);color:#fff;b
   <div><h2 id="ha">Your house can be raided too</h2><p>Other players can break in, even while you are away. You can do the same to them: one robber, six minutes, get in and get out.</p></div>
   <div class="trailer" id="trailer"><video playsinline preload="none" src="media/reel_en.mp4" aria-label="Watch the trailer"></video><button type="button" aria-label="Play the trailer with sound"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 1v22l18-11z"/></svg></span></button></div>
  </div></section>
- <section class="entrar ancho" aria-labelledby="hj"><h2 id="hj">Be one of the first inside</h2><p>We need Android players to test it with us. Leave the Gmail address you use on Google Play and we will get you access.</p><button class="boton" type="button" data-entrar><span>Join the Android test</span></button></section>
+ <section class="entrar ancho" aria-labelledby="hj"><h2 id="hj">Be one of the first inside</h2><p>We need Android players to test it with us. Leave the Gmail address you use on Google Play and we will get you access.</p><button class="boton" type="button" data-entrar><span data-ya="See my steps">Join the Android test</span></button></section>
 </main>
 <footer><div class="ancho"><nav aria-label="Languages and pages"><a href="legal/en/privacy.html">Privacy</a><a href="legal/en/terms.html">Terms</a><a href="legal/en/delete-account.html">Delete your account</a><a href="legal/en/support.html">Support</a><a href="es/" hreflang="es" lang="es">Español</a></nav><p>Rated for adults: realistic violence, simulated gambling and references to a made-up drug.</p></div></footer>
 
@@ -146,11 +149,11 @@ ol a{justify-self:start;padding:.55rem 1rem;background:var(--tinta);color:#fff;b
   <p class="error" id="e" role="alert"></p>
   <button class="boton" type="submit">Sign me up</button>
  </form>
- <div id="espera" hidden><h2 tabindex="-1">You are on the list</h2><p>Google is still reviewing the game. As soon as it is approved we will email the download link to <b></b>. Check your spam folder too.</p></div>
+ <div id="espera" hidden><h2 tabindex="-1">You are on the list</h2><p>Google is still reviewing the game. As soon as it is approved we will email the download link to <b></b>. Check your spam folder too.</p><button class="otro" type="button">Use a different email</button></div>
  <div id="pasos" hidden><h2 tabindex="-1">You are on the list</h2><p>We also sent these steps to <b></b>. Use that same account on your phone.</p><ol>
-  <li><strong>Join the test group</strong><p>One tap on “Join group”. That is what gives your account access.</p><a data-k="group" target="_blank" rel="noopener">Open the group</a></li>
-  <li><strong>Accept the test</strong><p>Google shows a page with a “Become a tester” button.</p><a data-k="optin" target="_blank" rel="noopener">Open the test page</a></li>
-  <li><strong>Install the game</strong><p>Google Play can take a few minutes to show it. Keep it installed for 14 days: that helps us reach the public release.</p><a data-k="store" target="_blank" rel="noopener">Open Google Play</a></li></ol></div>
+  <li><strong>Join the test group <span class="visto" hidden>(opened)</span></strong><p>One tap on “Join group”. That is what gives your account access.</p><a data-k="group" target="_blank" rel="noopener">Open the group</a></li>
+  <li><strong>Accept the test <span class="visto" hidden>(opened)</span></strong><p>Google shows a page with a “Become a tester” button.</p><a data-k="optin" target="_blank" rel="noopener">Open the test page</a></li>
+  <li><strong>Install the game <span class="visto" hidden>(opened)</span></strong><p>If Google Play says the app is not available, check that it is using the account above and try again in a while: Google needs time to recognise each new tester. Keep the game installed for 14 days: that helps us reach the public release.</p><a data-k="store" target="_blank" rel="noopener">Open Google Play</a></li></ol><button class="otro" type="button">Use a different email</button></div>
 </dialog>
 <script>
 (()=>{
@@ -172,14 +175,23 @@ $('#ios').onclick=e=>{const m=$('#iosmsg');m.hidden=!m.hidden;e.currentTarget.se
 const d=$('#d'),f=$('#f'),err=$('#e'),b=$('.boton',f),mal=(t,el)=>{err.textContent=t;$('#m').setAttribute('aria-invalid',el===$('#m'));if(el)el.focus()};
 $$('[data-entrar]').forEach(x=>x.onclick=()=>{d.showModal();if(!f.hidden)$('#m').focus()});
 $('.cerrar').onclick=()=>d.close();d.onclick=e=>{if(e.target===d&&e.offsetY<0||e.target===d&&(e.clientX<d.getBoundingClientRect().left||e.clientX>d.getBoundingClientRect().right||e.clientY<d.getBoundingClientRect().top||e.clientY>d.getBoundingClientRect().bottom))d.close()};
+// recordar el registro en este navegador: al volver se abren los pasos, no el formulario
+const K='traphouse.tester',leer=()=>{try{const v=JSON.parse(localStorage.getItem(K));return v&&v.m?v:null}catch(_){return null}},guardar=v=>{try{v?localStorage.setItem(K,JSON.stringify(v)):localStorage.removeItem(K)}catch(_){}};
+const rotulos=$$('[data-ya]').map(x=>[x,x.textContent]),rotular=ya=>rotulos.forEach(([x,t])=>x.textContent=ya?x.dataset.ya:t);
+let estado=null;
+const mostrar=v=>{estado=v;const s=$(v.open?'#pasos':'#espera');$(v.open?'#espera':'#pasos').hidden=true;$('p b',s).textContent=v.m;
+ if(v.open)$$('a[data-k]',s).forEach(a=>{const u=(v.links||{})[a.dataset.k],l=a.closest('li'),h=(v.vistos||[]).includes(a.dataset.k);if(typeof u==='string'&&u.startsWith('https://'))a.href=u;else l.hidden=true;l.classList.toggle('listo',h);$('.visto',l).hidden=!h});
+ f.hidden=true;s.hidden=false;d.setAttribute('aria-labelledby','');rotular(true);return s};
+$$('#pasos a[data-k]').forEach(a=>a.addEventListener('click',()=>{if(!estado)return;estado.vistos=[...new Set([...(estado.vistos||[]),a.dataset.k])];guardar(estado);mostrar(estado)}));
+$$('.otro').forEach(x=>x.onclick=()=>{estado=null;guardar(null);$('#pasos').hidden=$('#espera').hidden=true;f.hidden=false;d.setAttribute('aria-labelledby','dt');rotular(false);$('#m').value='';$('#a').checked=false;$('#m').focus()});
+const antes=leer();if(antes){mostrar(antes);if(!antes.open)fetch(API,{method:'POST',body:JSON.stringify({email:antes.m,adult:true,lang:'en',website:''})}).then(r=>r.json()).then(r=>{if(r.ok&&r.open){const v={...antes,open:true,links:r.links};guardar(v);mostrar(v)}}).catch(()=>{})}
 f.onsubmit=async e=>{e.preventDefault();const m=$('#m').value.trim().toLowerCase();
  if(!/^[a-z0-9][a-z0-9._%+-]*@[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(m))return mal(X.email,$('#m'));
  if(!$('#a').checked)return mal(X.ageerr,$('#a'));
  mal('');b.disabled=true;b.textContent=X.sending;
  try{const r=await(await fetch(API,{method:'POST',body:JSON.stringify({email:m,adult:true,lang:'en',website:f.website.value})})).json();
   if(!r.ok){mal(r.error==='email'?X.email:r.error==='busy'?X.busy:X.fail,r.error==='email'?$('#m'):null);return}
-  const s=$(r.open?'#pasos':'#espera');$('p b',s).textContent=m;if(r.open)$$('a[data-k]',s).forEach(a=>{const u=r.links[a.dataset.k];if(u&&u.startsWith('https://'))a.href=u;else a.closest('li').hidden=true});
-  f.hidden=true;s.hidden=false;d.setAttribute('aria-labelledby','');$('h2',s).focus()
+  const v=leer(),n={m,open:r.open,links:r.links,vistos:v&&v.m===m?v.vistos:[]};guardar(n);$('h2',mostrar(n)).focus()
  }catch(_){mal(X.fail)}finally{b.disabled=false;b.textContent=X.send}};
 })();
 </script>
