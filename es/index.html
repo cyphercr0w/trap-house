@@ -101,6 +101,12 @@ ol li.listo::before{content:'\2713'}
 .otro{margin-top:.6rem;padding:.6rem 0;min-height:44px;border:0;background:none;color:inherit;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
 ol p{margin:.1rem 0 .4rem;font-size:1.03rem}
 ol a{justify-self:start;padding:.55rem 1rem;background:var(--tinta);color:#fff;border-radius:8px;text-decoration:none}
+.invita{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid rgb(12 13 15/.18)}
+.invita h3{margin:0;font-size:1.35rem;font-weight:800;line-height:1.15}
+.invita>div{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem}
+.invita button,.invita a{min-height:48px;display:inline-flex;align-items:center;padding:.55rem 1rem;border:2px solid var(--tinta);border-radius:8px;background:none;color:var(--tinta);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.invita [hidden]{display:none}
+.invita button:hover,.invita a:hover{background:var(--tinta);color:#fff}
 .mas{font-weight:600}
 .dudas{background:var(--panel)}
 .dudas .ancho{padding-block:clamp(4rem,9vw,7rem);display:grid;gap:clamp(2rem,5vw,4.5rem);grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
@@ -164,7 +170,7 @@ figcaption strong{display:block;font-size:1.7rem;line-height:1.1;color:var(--sol
  </div></section>
  <section class="entrar ancho" aria-labelledby="hj"><h2 id="hj">Sé de los primeros en entrar</h2><p>Buscamos jugadores de Android que lo prueben con nosotros. Deja el Gmail que usas en Google Play y te damos acceso.</p><button class="boton" type="button" data-entrar="final"><span data-ya="Ver mis pasos">Entrar a la prueba de Android</span></button><p class="mas"><a href="./prueba-cerrada/">Mira cada paso de la prueba cerrada</a></p></section>
 </main>
-<footer><div class="ancho"><nav aria-label="Idiomas y páginas"><a href="./prueba-cerrada/">Prueba cerrada</a><a href="./como-jugar/">Cómo jugar</a><a href="../legal/es/privacy.html">Privacidad</a><a href="../legal/es/terms.html">Términos</a><a href="../legal/es/delete-account.html">Borrar tu cuenta</a><a href="../legal/es/support.html">Soporte</a><a href="https://www.facebook.com/traphousestreetempire" target="_blank" rel="noopener" data-ev="Abrir Facebook" data-lugar="pie">Facebook</a><a href="../" hreflang="en" lang="en" data-ev="Cambiar idioma" data-lugar="pie">English</a></nav><p>Solo para adultos: violencia realista, apuestas simuladas y referencias a una droga inventada.</p></div></footer>
+<footer><div class="ancho"><nav aria-label="Idiomas y páginas"><a href="./prueba-cerrada/">Prueba cerrada</a><a href="./como-jugar/">Cómo jugar</a><a href="./prensa/">Prensa y creadores</a><a href="../legal/es/privacy.html">Privacidad</a><a href="../legal/es/terms.html">Términos</a><a href="../legal/es/delete-account.html">Borrar tu cuenta</a><a href="../legal/es/support.html">Soporte</a><a href="https://www.facebook.com/traphousestreetempire" target="_blank" rel="noopener" data-ev="Abrir Facebook" data-lugar="pie">Facebook</a><a href="../" hreflang="en" lang="en" data-ev="Cambiar idioma" data-lugar="pie">English</a></nav><p>Solo para adultos: violencia realista, apuestas simuladas y referencias a una droga inventada.</p></div></footer>
 
 <dialog id="d" aria-labelledby="dt">
  <button class="cerrar" type="button" aria-label="Cerrar"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2l16 16M18 2L2 18"/></svg></button>
@@ -176,11 +182,11 @@ figcaption strong{display:block;font-size:1.7rem;line-height:1.1;color:var(--sol
   <p class="error" id="e" role="alert"></p>
   <button class="boton" type="submit">Anotarme</button>
  </form>
- <div id="espera" hidden><h2 id="he" tabindex="-1">Ya estás en la lista</h2><p>Google todavía está revisando el juego. Apenas lo apruebe te mandamos el enlace de descarga a <b></b>. Mira también en correo no deseado.</p><button class="otro" type="button">Usar otro correo</button></div>
+ <div id="espera" hidden><h2 id="he" tabindex="-1">Ya estás en la lista</h2><p>Google todavía está revisando el juego. Apenas lo apruebe te mandamos el enlace de descarga a <b></b>. Mira también en correo no deseado.</p><div class="invita"><h3>¿Conoces a alguien a quien le gustaría?</h3><p>La prueba necesita más jugadores. Mándale esta página.</p><div><button type="button" data-inv="compartir" hidden>Compartir</button><a data-inv="whatsapp" target="_blank" rel="noopener" href="https://wa.me/?text=Me%20anot%C3%A9%20para%20probar%20Trap%20House%2C%20un%20juego%20de%20robos%20para%20Android.%20T%C3%BA%20tambi%C3%A9n%20puedes%20entrar%3A%20https%3A//playtraphouse.com/es/%3Futm_source%3Damigo%26utm_medium%3Dwhatsapp">WhatsApp</a><button type="button" data-inv="copiar" data-hecho="Copiado">Copiar enlace</button></div></div><button class="otro" type="button">Usar otro correo</button></div>
  <div id="pasos" hidden><h2 id="hp" tabindex="-1">Ya estás en la lista</h2><p>También mandamos estos pasos a <b></b>. Usa esa misma cuenta en tu celular.</p><ol>
   <li><strong>Únete al grupo de prueba <span class="visto" hidden>(abierto)</span></strong><p>Un toque en «Unirse al grupo». Eso es lo que le da acceso a tu cuenta.</p><a data-k="group" target="_blank" rel="noopener">Abrir el grupo</a></li>
   <li><strong>Acepta la prueba <span class="visto" hidden>(abierto)</span></strong><p>Google muestra una página con el botón «Convertirme en tester».</p><a data-k="optin" target="_blank" rel="noopener">Abrir la página de prueba</a></li>
-  <li><strong>Instala el juego <span class="visto" hidden>(abierto)</span></strong><p>Deja unos 2 GB libres: el juego ocupa 800 MB. Si Google Play dice que no está disponible o que no se puede descargar, comprueba que use la cuenta de arriba y vuelve a probar en un rato: Google tarda en reconocer a cada tester nuevo. Deja el juego instalado 14 días: así nos ayudas a llegar al lanzamiento público.</p><a data-k="store" target="_blank" rel="noopener">Abrir Google Play</a></li></ol><button class="otro" type="button">Usar otro correo</button></div>
+  <li><strong>Instala el juego <span class="visto" hidden>(abierto)</span></strong><p>Deja unos 2 GB libres: el juego ocupa 800 MB. Si Google Play dice que no está disponible o que no se puede descargar, comprueba que use la cuenta de arriba y vuelve a probar en un rato: Google tarda en reconocer a cada tester nuevo. Deja el juego instalado 14 días: así nos ayudas a llegar al lanzamiento público.</p><a data-k="store" target="_blank" rel="noopener">Abrir Google Play</a></li></ol><div class="invita"><h3>¿Conoces a alguien a quien le gustaría?</h3><p>La prueba necesita más jugadores. Mándale esta página.</p><div><button type="button" data-inv="compartir" hidden>Compartir</button><a data-inv="whatsapp" target="_blank" rel="noopener" href="https://wa.me/?text=Me%20anot%C3%A9%20para%20probar%20Trap%20House%2C%20un%20juego%20de%20robos%20para%20Android.%20T%C3%BA%20tambi%C3%A9n%20puedes%20entrar%3A%20https%3A//playtraphouse.com/es/%3Futm_source%3Damigo%26utm_medium%3Dwhatsapp">WhatsApp</a><button type="button" data-inv="copiar" data-hecho="Copiado">Copiar enlace</button></div></div><button class="otro" type="button">Usar otro correo</button></div>
 </dialog>
 <script>
 // Medición propia, sin cookies. Se carga cuando la página ya terminó, y a un evento solo van palabras fijas: nunca lo que alguien escribe.
@@ -191,7 +197,7 @@ const carga=()=>{const s=document.createElement('script');s.src=AN;s.dataset.dom
 document.readyState==='complete'?carga():addEventListener('load',carga)}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-ev]');if(a)med(a.dataset.ev,a.dataset.lugar?{lugar:a.dataset.lugar}:{})});
 (()=>{
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],X={"email": "Escribe el correo completo, por ejemplo nombre@gmail.com.", "ageerr": "Para entrar debes tener 18 años o más y marcar la casilla.", "fail": "No pudimos anotarte. Revisa tu conexión y prueba otra vez.", "busy": "Hay demasiados registros en este momento. Prueba en unos minutos.", "send": "Anotarme", "sending": "Anotándote…", "pausar": "Pausar el video de fondo", "seguir": "Reproducir el video de fondo"},API="https://script.google.com/macros/s/AKfycbx5cTg60mkKjRy8_DZnfgm4e4l_Axx1sNg7NqimCuYvvvaafgWBVLoOd8JID7I5T6Sm/exec",R="../";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],X={"email": "Escribe el correo completo, por ejemplo nombre@gmail.com.", "ageerr": "Para entrar debes tener 18 años o más y marcar la casilla.", "fail": "No pudimos anotarte. Revisa tu conexión y prueba otra vez.", "busy": "Hay demasiados registros en este momento. Prueba en unos minutos.", "send": "Anotarme", "sending": "Anotándote…", "pausar": "Pausar el video de fondo", "seguir": "Reproducir el video de fondo", "inv": "Me anoté para probar Trap House, un juego de robos para Android. Tú también puedes entrar:", "invu": "https://playtraphouse.com/es/?utm_source=amigo&utm_medium=compartir"},API="https://script.google.com/macros/s/AKfycbx5cTg60mkKjRy8_DZnfgm4e4l_Axx1sNg7NqimCuYvvvaafgWBVLoOd8JID7I5T6Sm/exec",R="../";
 // portada: primero la foto; el video llega solo cuando lo demás ya cargó, y nunca si se pide menos movimiento, ahorro de datos o la red es lenta
 const alto=matchMedia('(max-aspect-ratio:1/1)'),red=navigator.connection||{},pb=$('#pausa');
 let v=null,quiso=!matchMedia('(prefers-reduced-motion:reduce)').matches&&!red.saveData&&!/2g|3g/.test(red.effectiveType||'');
@@ -232,6 +238,12 @@ f.onsubmit=async e=>{e.preventDefault();const m=$('#m').value.trim().toLowerCase
   if(!r.ok){med('Registro con error',{motivo:r.error==='email'?'correo':r.error==='busy'?'saturado':'rechazado'});mal(r.error==='email'?X.email:r.error==='busy'?X.busy:X.fail,r.error==='email'?$('#m'):null);return}
   const v=leer(),n={m,open:r.open,links:r.links,vistos:v&&v.m===m?v.vistos:[]};guardar(n);med('Registro enviado');$('h2',mostrar(n)).focus()
  }catch(_){med('Registro con error',{motivo:'red'});mal(X.fail)}finally{b.disabled=false;b.textContent=X.send}};
+// invitar a otra persona: comparte solo la dirección de la página, nunca el correo anotado
+const INV={text:X.inv,url:X.invu};
+$$('[data-inv]').forEach(x=>{const k=x.dataset.inv;if(k==='compartir')x.hidden=!navigator.share;x.addEventListener('click',async()=>{
+ if(k==='compartir'){try{await navigator.share(INV)}catch(_){return}}
+ if(k==='copiar'){try{await navigator.clipboard.writeText(INV.url)}catch(_){return}const t=x.textContent;x.textContent=x.dataset.hecho;setTimeout(()=>x.textContent=t,2500)}
+ med('Invitar',{medio:k})})});
 // las guías enlazan con #join: abre el formulario, o los pasos si ya hay registro
 const enlace=()=>{if(location.hash==='#join'){history.replaceState(history.state,'',location.pathname+location.search);abrir('guía')}};enlace();addEventListener('hashchange',enlace);
 })();

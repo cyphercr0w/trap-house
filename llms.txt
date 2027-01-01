@@ -2,7 +2,7 @@
 
 > Trap House: Street Empire is an online multiplayer heist game for Android, published by REX Corp. Players rob a shared coastal city, sell the loot and build houses that others can raid. It is in closed testing on Google Play, for adults only.
 
-Facts as of 2026-12-31. The game is in development and details can change.
+Facts as of 2027-01-01. The game is in development and details can change.
 
 - Platform: Android 7.0 or later
 - Players: Online, solo or in crews of up to three
@@ -58,6 +58,7 @@ There is no public release date yet. The closed test comes first.
 - [Home](https://playtraphouse.com/): the game, the trailer and the sign-up form for the closed test
 - [Closed test](https://playtraphouse.com/closed-test/): Join the Trap House: Street Empire closed test on Google Play step by step, and what to do if the game shows as not available.
 - [How to play](https://playtraphouse.com/how-to-play/): Your first robbery in Trap House: Street Empire: what to rob, how to avoid the police, where to sell the loot and how to protect your house.
+- [Press kit](https://playtraphouse.com/press/): Facts, trailer, screenshots and logo of Trap House: Street Empire, free to use in videos, streams and articles.
 - [Support](https://playtraphouse.com/legal/en/support.html): how to report a problem or recover an account
 - [Privacy policy](https://playtraphouse.com/legal/en/privacy.html)
 - [Terms of use](https://playtraphouse.com/legal/en/terms.html)
@@ -67,3 +68,4 @@ There is no public release date yet. The closed test comes first.
 - [Portada](https://playtraphouse.com/es/): el juego, el tráiler y el registro para la prueba cerrada
 - [Prueba cerrada](https://playtraphouse.com/es/prueba-cerrada/): Entra paso a paso a la prueba cerrada de Trap House: Street Empire en Google Play, y qué hacer si el juego aparece como no disponible.
 - [Cómo jugar](https://playtraphouse.com/es/como-jugar/): Tu primer robo en Trap House: Street Empire: qué robar, cómo evitar a la policía, dónde vender el botín y cómo cuidar tu casa.
+- [Prensa y creadores](https://playtraphouse.com/es/prensa/): Datos, tráiler, capturas y logo de Trap House: Street Empire, libres para usar en videos, directos y notas.
