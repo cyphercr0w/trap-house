@@ -7,7 +7,7 @@ Facts as of 2026-12-31. The game is in development and details can change.
 - Platform: Android 7.0 or later
 - Players: Online, solo or in crews of up to three
 - Price: Free closed test, no ads
-- Size: 1.2 GB, with 2 GB free
+- Size: 800 MB, with 2 GB free
 - Languages: English and Spanish
 - Fresh start: Every 15 days
 - Age: 18 or older
@@ -27,7 +27,7 @@ Yes, the closed test is free and has no ads. Masks and clothes change how you lo
 Android phones with version 7.0 or later. We are still testing more models, so tell us if it runs badly on yours.
 
 ### How much space does it take?
-It takes up 1.2 GB. Keep about 2 GB free so the download and the updates fit.
+It takes up 800 MB. Keep about 2 GB free so the download and the updates fit.
 
 ### How do I join the test?
 Sign up at playtraphouse.com with the Gmail address you use on Google Play. You then get three steps: join the test group, accept the test and install the game.
