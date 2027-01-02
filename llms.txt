@@ -1,10 +1,10 @@
 # Trap House: Street Empire
 
-> Trap House: Street Empire is an online multiplayer heist game for Android, published by REX Corp. Players rob a shared coastal city, sell the loot and build houses that others can raid. It is in closed testing on Google Play, for adults only.
+> Trap House: Street Empire is an online multiplayer heist game for Android and iPhone, published by REX Corp. Players rob a shared coastal city, sell the loot and build houses that others can raid. It is in closed testing on Google Play, for adults only.
 
 Facts as of 2027-01-01. The game is in development and details can change.
 
-- Platform: Android 7.0 or later
+- Platform: Android 7.0 or later, iOS 15 or later
 - Players: Online, solo or in crews of up to three
 - Price: Free closed test, no ads
 - Size: About 520 MB, with 2 GB free
@@ -12,19 +12,19 @@ Facts as of 2027-01-01. The game is in development and details can change.
 - Fresh start: Every 15 days
 - Age: 18 or older
 - Publisher: REX Corp. Contact: bitdeck.10@gmail.com
-- iPhone: no version yet. Android comes first.
+- iPhone: free beta on TestFlight, iOS 15 or later: https://testflight.apple.com/join/wnPbUvfk. Not on the App Store yet.
 - Release date: not announced. The closed test comes first.
 
 ## Questions and answers
 
 ### What is Trap House: Street Empire?
-It is an online multiplayer heist game for Android, played in third person. You rob stores, houses and a bank, escape the police, sell the loot and build a house that other players can raid.
+It is an online multiplayer heist game for Android and iPhone, played in third person. You rob stores, houses and a bank, escape the police, sell the loot and build a house that other players can raid.
 
 ### Is it free?
 Yes, the closed test is free and has no ads. Masks and clothes change how you look, never how strong you are.
 
 ### Which phones does it run on?
-Android phones with version 7.0 or later. We are still testing more models, so tell us if it runs badly on yours.
+Phones with Android 7.0 or later, and iPhones with iOS 15 or later. We are still testing more models, so tell us if it runs badly on yours.
 
 ### How much space does it take?
 It takes up about 520 MB: 67 MB from Google Play and the rest the first time you open it. Keep about 2 GB free so the download and the updates fit.
@@ -33,7 +33,7 @@ It takes up about 520 MB: 67 MB from Google Play and the rest the first time you
 Sign up at playtraphouse.com with the Gmail address you use on Google Play. You then get three steps: join the test group, accept the test and install the game.
 
 ### Is there an iPhone version?
-Not yet. Android comes first and the App Store comes later, with no date so far. Tap the iPhone button and leave your email: we will tell you when it is out.
+Yes, as a free beta. Install TestFlight, Apple’s app for trying betas, then tap the iPhone button at playtraphouse.com and accept the invitation. It needs iOS 15 or later. It is not on the App Store yet.
 
 ### Is it an online game?
 Yes. You share the city with other players, so you need a connection. There is also an offline mode, with separate progress that never mixes with your online game.
